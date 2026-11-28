@@ -181,17 +181,18 @@
 ## 10. 아직 정하지 않은 것
 
 - **심사위원 접속 방식**: 클라우드 배포 + QR, 노트북 하나, 공유 주소 중 나중에 정한다. 시나리오 5단계(심사위원이 후임자가 되어 질문)가 여기에 달려 있다.
-- API §8-9: 토큰 헤더를 하나로 할지, 업무 뽑기·질문 만들기를 비동기로 둘지.
-- 대역으로 넘어가는 AI 응답 시간 기준(설정값).
+- API §8-9: 토큰 헤더를 하나로 할지, 업무 뽑기·질문 만들기를 비동기로 둘지, 대역으로 넘어가는 AI 응답 시간 기준(설정값).
 
-## 11. API 초안(§8)에 반영할 것
+## 11. API 초안(§8)에 반영한 것
 
-| 이 문서의 결정 | API 초안에서 바꿀 곳 |
+2026-11-28 Backend `feat/인수인계-API-계약` 브랜치의 `API.md` §8에 모두 반영했다.
+
+| 이 문서의 결정 | API 초안에서 바뀐 곳 |
 |---|---|
 | 말로 고치기 In | `POST /api/handovers/{id}/document/sentences/{sid}/voice-edit` 추가(녹음 → 새 답 → 문장 다시 정리). §8-9의 "말로 고치기" 항목 지우기 |
 | 내보내기 In | `GET /api/handovers/{id}/export.pdf` · `export.docx` 추가 |
 | 더 하기 In | `POST /api/handovers/{id}/questions/pull` 추가(다음 날 질문 하나를 오늘로). 응답에 바뀐 `plan.finish_date` |
-| 근거 검사 실패 → 원문 | 문장에 `raw: true`("정리 안 됨") 추가. `document_changes.dropped`는 원문으로 바뀐 수로 의미를 바꿈 |
-| 개인정보 가림 | 전사본·문장에 `masked: true`, 이름 표시용 `pii_check: true` 추가. 승인 응답에 표시된 문장 수 |
+| 근거 검사 실패 → 원문 | 문장에 `raw: true`("정리 안 됨") 추가. `document_changes`에 원문으로 넣은 수 `raw`를 더함(`dropped`는 버린 AI 문장 수로 그대로, 발표용 측정치) |
+| 개인정보 가림 | 전사본·문장에 `masked: true`, 이름 표시용 `pii_check: true` 추가. `GET /document`의 `approval_notes`에 표시된 문장 수와 녹음 안내 |
 | 승인 후 바뀜 | 문장에 `changed_after_approval: true` 추가. §8-5 승인 설명에 표시 규칙 |
 | 완성일에 남은 질문 | §8-2의 `review` 단계에서도 답하기가 된다고 명시 |
