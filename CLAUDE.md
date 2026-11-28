@@ -1,6 +1,6 @@
 # 팀 공통 지침 — 협업 규칙 (AGENTS.md는 CLAUDE.md와 같은 내용이다. 고칠 때는 CLAUDE.md를 고치고 복사한다)
 
-이 문서는 사람과 AI(Claude Code, Codex 등) 모두가 따르는 **협업의 단일 기준**이다. 프론트엔드·백엔드 세부는 각 저장소의 `CLAUDE.md`([Frontend](https://github.com/choiheesonghwang/Frontend), [Backend](https://github.com/choiheesonghwang/Backend))에 둔다. 여기와 어긋나는 규칙이 있으면 여기가 이긴다. 바꾸려면 팀 합의 후 이 문서부터 고치고, 두 코드 저장소의 `CLAUDE.md`·`AGENTS.md`에 같은 날 반영한다.
+이 문서는 사람과 AI(Claude Code, Codex 등) 모두가 따르는 **협업의 단일 기준**이다. 프론트엔드·백엔드 세부는 각 저장소의 `CLAUDE.md`([Frontend](https://github.com/hackathon-202611-ai-kookjin-team/Frontend), [Backend](https://github.com/hackathon-202611-ai-kookjin-team/Backend))에 둔다. 여기와 어긋나는 규칙이 있으면 여기가 이긴다. 바꾸려면 팀 합의 후 이 문서부터 고치고, 두 코드 저장소의 `CLAUDE.md`·`AGENTS.md`에 같은 날 반영한다.
 
 ## 바꾸지 않는 원칙 (넘겨줘)
 무엇을 만드는지는 `design/넘겨줘_기획서.md`가 기준이다. 아래 원칙은 두 코드 저장소의 지침에 그대로 옮겨 둔다.
@@ -15,14 +15,14 @@
 8. **일을 늘리지 않는다.** 원래 써야 하는 인수인계서를 짧게 만드는 서비스다. 기획서 4장의 "오늘" 범위를 먼저 끝내고, 새 기능·새 모드는 팀 합의 없이 넣지 않는다.
 
 ## 저장소 지도
-저장소는 네 개로 나뉜다. 모두 `https://github.com/choiheesonghwang/` 아래에 있다.
+저장소는 네 개로 나뉜다. 모두 `https://github.com/hackathon-202611-ai-kookjin-team/` 아래에 있다.
 
 | 저장소 | 내용 |
 |---|---|
-| [docs](https://github.com/choiheesonghwang/docs) (여기) | 공통 지침 원본(`CLAUDE.md`·`AGENTS.md`), 설계 문서(`design/`, 기획서는 `design/넘겨줘_기획서.md`), 역할 분담 |
-| [Backend](https://github.com/choiheesonghwang/Backend) | API 서버. API 계약은 `API.md` |
-| [Frontend](https://github.com/choiheesonghwang/Frontend) | 화면. 백엔드 응답 모양은 `src/domain/types.ts` |
-| [.github](https://github.com/choiheesonghwang/.github) | 첫 화면(`profile/README.md`), 이슈 양식(`.github/ISSUE_TEMPLATE/`) |
+| [docs](https://github.com/hackathon-202611-ai-kookjin-team/docs) (여기) | 공통 지침 원본(`CLAUDE.md`·`AGENTS.md`), 설계 문서(`design/`, 기획서는 `design/넘겨줘_기획서.md`), 역할 분담 |
+| [Backend](https://github.com/hackathon-202611-ai-kookjin-team/Backend) | API 서버. API 계약은 `API.md` |
+| [Frontend](https://github.com/hackathon-202611-ai-kookjin-team/Frontend) | 화면. 백엔드 응답 모양은 `src/domain/types.ts` |
+| [.github](https://github.com/hackathon-202611-ai-kookjin-team/.github) | 첫 화면(`profile/README.md`), 이슈 양식(`.github/ISSUE_TEMPLATE/`) |
 
 ## 작업 규칙
 - **커밋**: `<type>: <한국어 제목>` + 빈 줄 + 본문(무엇을·왜, `-` 목록). 타입은 `feat` `fix` `refactor` `docs` `test` `chore` `perf` `style`. 예 `feat: 면접 리포트 화면`. 이모지(gitmoji)는 붙이지 않는다. 한 커밋 = 한 가지 변경. AI 도구 흔적(Co-Authored-By, "Generated with" 등)을 남기지 않는다.
