@@ -2,12 +2,24 @@
 
 이 문서는 사람과 AI(Claude Code, Codex 등) 모두가 따르는 **협업의 단일 기준**이다. 프론트엔드·백엔드 세부는 각 저장소의 `CLAUDE.md`([Frontend](https://github.com/choiheesonghwang/Frontend), [Backend](https://github.com/choiheesonghwang/Backend))에 둔다. 여기와 어긋나는 규칙이 있으면 여기가 이긴다. 바꾸려면 팀 합의 후 이 문서부터 고치고, 두 코드 저장소의 `CLAUDE.md`·`AGENTS.md`에 같은 날 반영한다.
 
+## 바꾸지 않는 원칙 (넘겨줘)
+무엇을 만드는지는 `design/넘겨줘_기획서.md`가 기준이다. 아래 원칙은 두 코드 저장소의 지침에 그대로 옮겨 둔다.
+
+1. **AI는 질문만 잘한다.** 전임자가 말하지 않은 노하우는 만들지 않는다. 화면 문구: "AI는 질문만 합니다. 노하우는 전임자의 것입니다."
+2. **모든 문장은 실제 답과 연결된다.** 인수인계서의 문장마다 근거가 된 답(답 ID·녹음 위치)을 붙인다. 전임자가 고친 문장은 "전임자 수정"으로 표시하고 원래 답과의 연결을 유지한다.
+3. **사실 확인은 코드가 한다.** AI는 물을 자리를 찾고 답을 정리만 한다. 문장·질문에 나오는 숫자·부서명·사람·날짜는 근거 답이나 올린 문서에 실제로 있어야 하고, 없으면 버리고 다시 만든다. 검사를 끄거나 우회하지 않는다.
+4. **승인은 전임자가 한다.** 인수인계서는 전임자가 확인하고 승인해야 후임자에게 넘어간다. 빈 업무·항목은 숨기지 않고 경고한다.
+5. **모르면 넘긴다.** 후임자 질문에 근거 문장이 없으면 답을 지어내지 않고 "전임자에게 물어보기"로 넘긴다.
+6. **질문은 문서의 한 곳을 짚는다.** 모든 질문은 문서의 특정 문장을 근거로 갖고, 화면이 그 문장을 짚어 보여 준다(쪽·줄 번호로 말하지 않는다). 업무마다 예외·사람·일정·실수·실무 다섯 유형을 골고루 묻고, 지엽적인 트집은 잡지 않는다.
+7. **검사가 아니라 인터뷰.** 말투는 받아서 묻는다("그런 예외도 있었군요, 그때는…"). 꼬리질문은 방금 한 말을 인용해 질문당 최대 2회, 답이 "없어요"면 더 묻지 않는다.
+8. **일을 늘리지 않는다.** 원래 써야 하는 인수인계서를 짧게 만드는 서비스다. 기획서 4장의 "오늘" 범위를 먼저 끝내고, 새 기능·새 모드는 팀 합의 없이 넣지 않는다.
+
 ## 저장소 지도
 저장소는 네 개로 나뉜다. 모두 `https://github.com/choiheesonghwang/` 아래에 있다.
 
 | 저장소 | 내용 |
 |---|---|
-| [docs](https://github.com/choiheesonghwang/docs) (여기) | 공통 지침 원본(`CLAUDE.md`·`AGENTS.md`), 설계 문서, 역할 분담 |
+| [docs](https://github.com/choiheesonghwang/docs) (여기) | 공통 지침 원본(`CLAUDE.md`·`AGENTS.md`), 설계 문서(`design/`, 기획서는 `design/넘겨줘_기획서.md`), 역할 분담 |
 | [Backend](https://github.com/choiheesonghwang/Backend) | API 서버. API 계약은 `API.md` |
 | [Frontend](https://github.com/choiheesonghwang/Frontend) | 화면. 백엔드 응답 모양은 `src/domain/types.ts` |
 | [.github](https://github.com/choiheesonghwang/.github) | 첫 화면(`profile/README.md`), 이슈 양식(`.github/ISSUE_TEMPLATE/`) |
